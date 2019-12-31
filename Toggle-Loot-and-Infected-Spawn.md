@@ -1,7 +1,7 @@
 # Step 1
 Navigate to your community offline mode installation. It is typically located here: `Steam\steamapps\common\DayZ\Missions\DayZCommunityOfflineMode.Enoch`
 # Step 2
-Go into the folder `core` and open the file `DayZCOfflineMLivonia.c` with your preferred text editor (E.g Notepad++).
+Go into the folder `core` and open the file `CommunityOfflineClient.c` with your preferred text editor (E.g Notepad++).
 # Step 3
 Change line 3 to adjust the state.
 * true = enabled = loot and infected will spawn
